@@ -1,0 +1,5 @@
+livekit-agents>=1.2.0
+python-dotenv
+livekit-plugins-aws[realtime]
+livekit-plugins-noise-cancellation
+livekit-agents[turn-detector]

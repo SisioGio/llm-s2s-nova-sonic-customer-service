@@ -1,0 +1,5 @@
+[project]
+  subdomain = "nova-sonic-demo-2kxmerre"
+
+[agent]
+  id = "CA_9s76PrTsoPuK"
